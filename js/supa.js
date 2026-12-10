@@ -12,7 +12,7 @@
   });
 
   // Choices on the Create account form. Keep in sync with supabase/01_profiles.sql.
-  var ROLES = ['Content writer', 'Graphic designer', 'Video editor', 'Developer', 'Meta ads manager', 'Media coordinator', 'Google Ads & SEO specialist'];
+  var ROLES = ['VIDEO EDITOR', 'WEB DEVELOPER & SEARCH MARKETINNG SPECIALIST', 'CONTENT & SOCIAL MEDIA COORDINATOR', 'GRAPHIC DESIGNER', 'WEB DEVELOPER & PAID SOCIAL INTERN', 'CONTENT & SOCIAL MEDIA INTERN', 'CONTENT & SOCIAL MEDIA INTERN'];
   var SERVICES = ['Content', 'Design', 'Video', 'Website', 'Meta Ads', 'Google Ads & SEO'];
 
   var FIELDS = 'id, email, full_name, role_title, phone, services, status, is_owner, viewer, created_at';
